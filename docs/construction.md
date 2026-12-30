@@ -62,7 +62,7 @@ Auf der geschlossenen Stirnseite des kurzen Zylinders sind zwei Öffnungen zu se
 
 <img src="../images/baldachin-bohrungen.webp" width="340" alt="Baldachinteil von außen mit mittiger kleiner und versetzter großer Bohrung">
 
-Die Schraubbefestigung wurde gewählt, damit der Baldachin möglichst bündig abschließt. Eine geklebte Magnetbefestigung war eine alternative Idee, wurde jedoch nicht validiert.
+Die Schraubbefestigung wurde gewählt, damit der Baldachin möglichst bündig abschließt. Der Erfinder empfiehlt eine **Unterlegscheibe unter dem Schraubenkopf**, um die Kraft auf eine größere Kunststofffläche zu verteilen und das Eindrehen beziehungsweise Durchziehen des Schraubenkopfes durch den vergleichsweise weichen Kunststoff zu erschweren. Eine geklebte Magnetbefestigung war eine alternative Idee, wurde jedoch nicht validiert. Eine Unterlegscheibe ersetzt keinen Tragfähigkeitsnachweis.
 
 Die genannten Bohrergrößen sind die tatsächlich beim Prototyp verwendeten Nennmaße, keine verbindlichen Vorgaben für andere Nachbauten. Die kleinere Bohrung richtet sich nach der verwendeten Befestigungsschraube, die größere nach dem Außendurchmesser der durchzuführenden Leitung und der geeigneten Leitungsdurchführung. Wandstärke und Befestigungsmittel sind noch nicht näher dokumentiert. Die mechanische Eignung von Kunststoff, Schraube, Untergrund und Leitungsdurchführung muss für die tatsächliche Installation geprüft werden.
 
@@ -88,7 +88,15 @@ Das erste Foto dokumentiert ausschließlich den geöffneten Aufbau. Die dort sic
 
 ## 8. Fallsicherung und weitere Entwicklung
 
-- Die vorhandene Aufhängeöse der Baufassung soll am geeigneten Befestigungspunkt unabhängig vom Klickverschluss gesichert werden. Die Aufnahme muss auch den unteren Zylinder bei einem Versagen der Rastverbindung sicher halten; dies ist noch zu prüfen.
+### Umgesetztes Fallschutzkonzept (Prototyp)
+
+Der Erfinder hat für die zusätzliche Sicherung an der Schraubverbindung eine Büroklammer oberhalb der Unterlegscheibe positioniert. Die Befestigungsschraube läuft durch die Klammer. Eine lockere Verbindung mittels Faden oder Draht führt zur vorhandenen Aufhängeöse der Baufassung.
+
+Die Verbindung soll im normalen Zustand **nicht tragend und nicht unter Zug** stehen. Das Eigengewicht wird weiterhin vom mechanischen Aufbau einschließlich Klickverschluss getragen. Die zusätzliche Verbindung ist lediglich als Fangverbindung für den Fall gedacht, dass sich der Klickverschluss löst. Elektrische Anschlussleiter werden nicht als Sicherung berücksichtigt.
+
+Diese improvisierte Prototyplösung ist noch keine nachgewiesene Fallsicherung. Insbesondere Büroklammer, Faden/Draht, Öse, Befestigungspunkt, verbleibende Fassungsaufnahme sowie die dynamische Belastung beim Auffangen müssen als Gesamtsystem geprüft werden. Für eine regulär montierte Leuchte sind zweckgeeignete, belastbare Sicherungskomponenten erforderlich; auch ausreichender Abstand zu elektrischen Teilen ist fachkundig sicherzustellen. Ein Faden oder eine Büroklammer ohne belegte Eignung darf hierfür nicht als verlässlicher Fallschutz angesehen werden.
+
+### Weitere Entwicklung
 - Der Klickverschluss soll im spannungsfreien Zustand das volle Eigengewicht der Verkleidung, Fassung und eines größeren Design-Leuchtmittels tragen können, ohne Lastaufnahme durch elektrische Leiter. Ein kurzfristiger Versuch ersetzt keine Dauerbelastungsprüfung.
 - Geplant sind größere Globe- oder Edison-Filamentleuchtmittel mit vergleichbar geringer Leistung.
 - Materialeigenschaften, Zugentlastung, Befestigung, elektrische Sicherheit und thermische Eignung sind noch nachzuweisen. Siehe [Prüfprotokoll](testing.md).

@@ -25,7 +25,8 @@ Es wurden keine konkreten Messwerte oder Sensorpositionen angegeben. Die Beobach
 - [ ] Lichtstrom, Sockeltyp, Gewicht und Typ der verwendeten Leuchtmittel ergänzen.
 - [ ] Design-Filamentleuchtmittel mit vergleichbarer geringer Leistungsaufnahme auswählen.
 - [ ] Spannungsfreie Prüfung der Rastverbindung mit dem tatsächlichen Gewicht, ohne Abstützung durch Anschlussleiter; Dauerlast, Alterung und Drehkräfte berücksichtigen.
-- [ ] Mechanische Sicherung über die Fassungsöse prüfen, einschließlich Sicherung des unteren Zylinders.
+- [x] Prototypische Fangverbindung über Befestigungsschraube, Unterlegscheibe, Büroklammer und lockeren Faden/Draht zur Fassungsöse umgesetzt (Angabe des Erfinders).
+- [ ] Eignung sämtlicher Komponenten und Befestigungspunkte als tatsächlicher Fallschutz sowie Sicherung des unteren Zylinders fachkundig nachweisen; bei Bedarf durch geeignete Sicherungskomponenten ersetzen.
 - [ ] Quantitative Temperaturprüfung im tatsächlichen Einbauzustand durch geeignete fachkundige Stelle: relevante Kontaktstellen, Material, Fassung, Gehäuse und Umgebung sowie thermisches Gleichgewicht.
 - [ ] Elektrische Prüfung, Berührungsschutz, Zugentlastung, Befestigung und Brandsicherheit fachkundig bewerten.
 - [ ] Optional: Zigbee-Temperaturtelemetrie und Home-Assistant-Warnungen als zusätzliche Diagnose, nicht als alleinige Schutzmaßnahme.

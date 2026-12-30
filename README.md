@@ -41,7 +41,7 @@ Das originale Produkt wird hier nur als Bezugsquelle für den Umbau genannt. Das
 | Quantitative Temperaturmessung | Ausstehend |
 | Kunststoffidentifikation | Dichtevergleich durchgeführt; genaue Zusammensetzung unbekannt |
 | Größere Design-Filamentlampen | Geplant |
-| Rastverbindung und unabhängige Fallsicherung | Konzept vorhanden; Belastungsnachweis ausstehend |
+| Rastverbindung und zusätzlicher Fallschutz | Improvisierte Fangverbindung am Prototyp umgesetzt; Belastungs- und Eignungsnachweis ausstehend |
 | Elektrische Sicherheitsprüfung | Ausstehend |
 
 ## Mitmachen
