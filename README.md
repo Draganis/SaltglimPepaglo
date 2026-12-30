@@ -46,7 +46,7 @@ Das originale Produkt wird hier nur als Bezugsquelle für den Umbau genannt. Das
 
 ## Mitmachen
 
-Ideen, konstruktive Verbesserungsvorschläge und dokumentierte Beobachtungen sind über Issues willkommen. Bitte unterscheidee zwischen Beobachtung, Messung und nachgewiesener Sicherheit. Keine Versuche an offen zugänglicher Netzspannung und keine Inbetriebnahme ungeprüfter Nachbauten.
+Ideen, konstruktive Verbesserungsvorschläge und dokumentierte Beobachtungen sind über Issues willkommen. Bitte unterscheidet zwischen Beobachtung, Messung und nachgewiesener Sicherheit. Keine Versuche an offen zugänglicher Netzspannung und keine Inbetriebnahme ungeprüfter Nachbauten.
 
 ## Lizenz
 
