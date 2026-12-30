@@ -26,7 +26,7 @@ Das originale Produkt wird hier nur als Bezugsquelle für den Umbau genannt. Das
 
 ## Dokumentation
 
-- [Konstruktion und mechanisches Konzept](docs/construction.md)
+- [Bebilderte Umbau-Dokumentation – 8 Schritte, 17 Originalfotos](docs/construction.md)
 - [Materialuntersuchung](docs/materials.md)
 - [Versuche und offene Prüfungen](docs/testing.md)
 - [Sicherheitshinweise](SAFETY.md)

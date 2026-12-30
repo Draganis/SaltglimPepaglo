@@ -1,38 +1,96 @@
-# Konstruktion
+# Konstruktion – bebilderte Umbau-Dokumentation
 
-[← Projektübersicht](../README.md) · [Sicherheit](../SAFETY.md)
+[← Projektübersicht](../README.md) · [Materialuntersuchung](materials.md) · [Prüfprotokoll](testing.md) · [Sicherheit](../SAFETY.md)
 
-**Entwicklungsprotokoll, keine Installationsanleitung für Netzspannung.**
+Dieses Kapitel dokumentiert den mechanischen Umbau, den der Projektinitiator Draganis an zwei Salz-/Pfeffermühlen vorgenommen hat. Die Originalfotos zeigen die einzelnen Arbeitsschritte.
 
-## Ausgangsmaterial
+> [!WARNING]
+> Alle mechanischen Arbeiten erfolgen an vollständig demontierten, spannungsfreien Kunststoffteilen. Dies ist keine Anleitung für den Anschluss an Netzspannung. Der gezeigte Umbau ist noch nicht sicherheitstechnisch freigegeben. Bei mechanischer Bearbeitung Augen und Hände schützen; Werkstück gegen Abrutschen sichern. Die elektrische Installation, mechanische Tragfähigkeit und Brandeignung müssen vor Nutzung fachkundig geprüft werden.
 
-[Lidl Salz-/Pfeffermühle – Artikel 100412084](https://www.lidl.de/p/salz-pfeffermuehle/p100412084). Beide Farbvarianten besitzen einen geriffelten zylindrischen Kunststoffkörper, einen Holzabschluss, eine Mahlmechanik und eine vorhandene Rastverbindung. Material, Wandstärke und Geometrie können bei anderen Chargen oder Produkten abweichen.
+## 1. Ausgangsprodukt und Funktionsprinzip
 
-## Konzept und bisheriger mechanischer Umbau
+[Lidl Salz-/Pfeffermühle – Artikel 100412084](https://www.lidl.de/p/salz-pfeffermuehle/p100412084).
 
-| Bauteil | Neue Funktion / Status |
+Die Mühle besteht im Wesentlichen aus einem langen und einem kurzen geriffelten Kunststoffzylinder, Holzabschluss, Mahlwerk mit zentraler Welle und inneren Halterungen. Die beiden Zylinder sind über eine vorhandene Klick-/Rastverbindung gekoppelt. Diese äußere Form und Verbindung werden weiterverwendet.
+
+| Originalteil | Neue Aufgabe |
 | --- | --- |
-| Kurzer Gehäuseteil | Dekorativer Deckenbaldachin; zentrales Befestigungsloch und seitliche Leitungsdurchführung |
-| Langer Gehäuseteil | Verkleidung um die Lampenfassung |
-| Ursprünglicher Klickverschluss | Lösbare Verbindung zwischen den Gehäuseteilen; Tragfähigkeit noch zu prüfen |
-| Innengeometrie | Mahlmechanik, Holzabschluss, ursprüngliche Welle und störende Stege entfernt; vorhandener ringförmiger Durchlass dient der axialen Positionierung von Fassung und Leuchtmittel |
-| Lampenfassung | Beim Prototyp verwendete Baufassung mit Aufhängeöse; konkrete Typdaten noch zu dokumentieren |
-| Lichtquelle | Warmweiße 2-W-Filament-LED; Sockeltyp und Lichtstrom noch zu dokumentieren |
+| Kurzer Zylinder | Dekorativer Deckenbaldachin |
+| Langer Zylinder | Fassungsverkleidung |
+| Originaler Klickverschluss | Lösbare Verbindung der Zylinder; Tragfähigkeit noch zu prüfen |
+| Ringförmiger Durchlass im langen Zylinder | Formschlüssige Aufnahme/Abstützung der Fassung |
+| Holzabschluss, Mahlwerk, Welle, störende Stege und Halterungen | Werden entfernt |
 
-![Herausgetrennter innerer Steg und schwarzes Gehäuse](../images/inner-ring.webp)
+<img src="../images/holzabschluss.webp" width="300" alt="Schwarze Mühle vor dem Ausbau mit Holzabschluss">
 
-Die Fotos zeigen den Umbauzustand, nicht geprüfte Montageanweisungen. Eine Beschädigung tragender Rastnasen, scharfe Kanten oder eine unzureichende mechanische Fixierung sind auszuschließen. Der Ring ist eine Fassungsaufnahme, aber keine nachgewiesene Leitungszugentlastung.
+## 2. Mahlwerk und Welle austreiben
 
-## Weiterentwicklung
+Der lange Zylinder wird vom kurzen Gehäuseteil getrennt. Bei Pepaglo hat der Erfinder die zentrale Metallwelle mit einem Hammer ausgetrieben, wodurch der Holzabschluss und die Mahlwerksmechanik aus ihrer ursprünglichen Verbindung gelöst werden konnten. Das Gehäuse darf dabei nicht reißen oder sich verformen; die Rastgeometrie bleibt erhalten. Der dokumentierte Eingriff betrifft das demontierte mechanische Mühlenteil, nicht eine Lampenfassung.
 
-- Die vorhandene Aufhängeöse der Fassung soll als unabhängige mechanische Sicherung am geeigneten Befestigungspunkt dienen. Ob dabei auch der untere Zylinder sicher gehalten wird, muss geprüft werden.
-- Gewicht und Drehkräfte größerer Filamentleuchtmittel ohne Lastaufnahme der Anschlussleiter betrachten.
-- Schraubbefestigung bevorzugt; magnetische Befestigung war eine alternative Designidee, ist jedoch nicht validiert.
-- Größere Globe- oder Edison-Filamentleuchtmittel mit vergleichbar geringer Leistung für beide Farbvarianten evaluieren. Keine Freigabe auf Basis der Wattzahl allein.
-- Eine geeignete Zugentlastung und ein vollständiger, sicherer elektrischer Anschluss sind gesondert durch eine Elektrofachkraft zu beurteilen.
+| Welle vor dem Ausbau | Austreiben der Welle mit dem Hammer | Welle entfernt |
+| :---: | :---: | :---: |
+| <img src="../images/mahlwerkswelle.webp" width="230" alt="Metallwelle im dreispeichigen Träger"> | <img src="../images/mahlwerk-austreiben.webp" width="230" alt="Hammer an der zentralen Metallwelle"> | <img src="../images/welle-entfernt.webp" width="230" alt="Welle entfernt, innerer Speichenträger noch sichtbar"> |
 
-## Varianten
+## 3. Langen Zylinder für die Fassungsaufnahme vorbereiten
 
-![Pepaglo mit vorhandener LED](../images/pepaglo.webp)
+Nach dem Entfernen der Welle befindet sich der dreispeichige, ringförmige Wellenhalter noch im Inneren. Dieser störende Träger wurde aus dem langen Zylinder gelöst und herausgenommen. Die Bilder zeigen den offenen Durchlass und den separat herausgenommenen Träger.
 
-![Saltglim in vorgesehener Einbaulage](../images/saltglim.webp)
+| Träger lösen | Herausgenommener Speichenträger | Freier Durchlass |
+| :---: | :---: | :---: |
+| <img src="../images/innenring-loesen.webp" width="230" alt="Störender innerer Halter wird gelöst"> | <img src="../images/inner-ring.webp" width="230" alt="Herausgenommener dreispeichiger Ring neben dem Gehäuse"> | <img src="../images/freier-durchlass.webp" width="230" alt="Langer Zylinder mit freiem ringförmigem Durchlass"> |
+
+Wichtig: Der herausgenommene dreispeichige Wellenhalter ist **nicht** der verbleibende ringförmige Durchlass, den der Erfinder für die Fassungsaufnahme nutzt. Die äußere Zylinderwand, die Rastbereiche und die verbleibende Aufnahme wurden nicht absichtlich entfernt. Ihre Festigkeit ist noch nicht nachgewiesen.
+
+## 4. Kurzen Zylinder zum Baldachin umbauen
+
+Im kurzen Gehäuseteil sitzt die ursprüngliche Mahlwerkshalterung. Diese wird für den benötigten Innenraum nicht mehr gebraucht. Der Erfinder hat die störenden Bestandteile mit einem Teppichmesser herausgeschnitten. Die drei außenliegenden Rastaufnahmen für den Klickverschluss bleiben erhalten.
+
+| Vorher (schwarz) | Nach dem Herausschneiden (schwarz) | Vergleich der vorbereiteten beigefarbenen Teile |
+| :---: | :---: | :---: |
+| <img src="../images/baldachin-vor-umbau.webp" width="230" alt="Baldachinteil mit ursprünglicher Mahlwerkshalterung"> | <img src="../images/baldachin-halterung-entfernt.webp" width="230" alt="Ausgeräumtes Baldachinteil mit erhaltenen Rastaufnahmen"> | <img src="../images/beige-bauteile.webp" width="230" alt="Beige Zylinderteile mit entferntem Halter und Speichenträger"> |
+
+Schnittkanten sollen frei von Graten und Rissen sein. Bearbeitete Rastnasen oder beschädigte tragende Bereiche dürfen nicht als zuverlässig angesehen werden. Das Bild der beigefarbenen Variante zeigt einen Zwischenstand; es dient dem Vergleich der inneren Geometrie.
+
+## 5. Zwei Bohrungen im Baldachinteil
+
+Auf der geschlossenen Stirnseite des kurzen Zylinders sind zwei Öffnungen zu sehen:
+
+| Bohrung | Funktion |
+| --- | --- |
+| Kleinere, mittige Öffnung | Aufnahme der mechanischen Befestigungsschraube zur Decke |
+| Größere, seitlich versetzte Öffnung | Durchlass für die Anschlussleitung; keine Zugentlastung allein durch die Bohrung |
+
+<img src="../images/baldachin-bohrungen.webp" width="340" alt="Baldachinteil von außen mit mittiger kleiner und versetzter großer Bohrung">
+
+Die Schraubbefestigung wurde gewählt, damit der Baldachin möglichst bündig abschließt. Eine geklebte Magnetbefestigung war eine alternative Idee, wurde jedoch nicht validiert.
+
+Bohrungsdurchmesser, Wandstärke und notwendige Befestigungsmittel wurden bisher nicht vermessen bzw. dokumentiert. Deshalb werden hier keine erfundenen Maßangaben gemacht. Die mechanische Eignung von Kunststoff, Schraube, Untergrund und Leitungsdurchführung muss für die tatsächliche Installation geprüft werden.
+
+## 6. Fassungsverkleidung und Leuchtmittel – mechanisches Konzept
+
+Der lange Zylinder umschließt die Baufassung. Der Erfinder nutzt den verbleibenden ringförmigen Durchlass: Die Fassung liegt auf der einen Seite, der Glaskolben des Leuchtmittels auf der anderen. So wird das Gehäuse axial positioniert. Die Konstruktion bietet Innenraum für die Anschlussleitung.
+
+| Fassungsaufnahme von innen | Leuchtmittel in der Verkleidung | Pepaglo als Prototyp |
+| :---: | :---: | :---: |
+| <img src="../images/fassung-eingesetzt.webp" width="230" alt="Fassung innerhalb des schwarzen Gehäuses"> | <img src="../images/leuchtmittel-eingesetzt.webp" width="230" alt="Filament-LED ragt aus dem Zylinder"> | <img src="../images/pepaglo.webp" width="230" alt="Schwarzer mechanisch zusammengesetzter Prototyp"> |
+
+Beim dokumentierten Prototyp kommt eine warmweiße 2-W-Filament-LED zum Einsatz. Typ und Sockelgröße der verwendeten Fassung sowie die genauen Maße sind noch zu ergänzen. Die axiale Aufnahme ist keine nachgewiesene Leitungszugentlastung. Offene elektrische Anschlüsse in den Fotos sind ausschließlich Entwicklungszustände, keine Vorlage zum Verdrahten.
+
+## 7. Zusammenführung der Zylinder
+
+Der ursprüngliche Klickverschluss verbindet den kurzen Baldachin und den langen Fassungszylinder. Dadurch bleibt die ursprüngliche durchgängige Riffelung erhalten und die Verkleidung ist demontierbar. Der Baldachin soll später den Anschlussbereich abdecken.
+
+| Geöffneter Entwicklungszustand | Geschlossene Saltglim | Lichtwirkung beim bisherigen Test |
+| :---: | :---: | :---: |
+| <img src="../images/saltglim-offen.webp" width="230" alt="Beiger Baldachin mit abgenommenem langem Zylinder und sichtbarem Anschlussbereich"> | <img src="../images/saltglim.webp" width="230" alt="Geschlossene Saltglim an der Decke"> | <img src="../images/saltglim-lit.webp" width="230" alt="Saltglim leuchtet mit warmem Durchschein am unteren Rand"> |
+
+Das erste Foto dokumentiert ausschließlich den geöffneten Aufbau. Die dort sichtbare Anschlussausführung ist nicht geprüft und darf nicht als Anschlussanleitung verstanden werden. Der vierstündige bisherige Test wird im [Prüfprotokoll](testing.md) beschrieben.
+
+## 8. Fallsicherung und weitere Entwicklung
+
+- Die vorhandene Aufhängeöse der Baufassung soll am geeigneten Befestigungspunkt unabhängig vom Klickverschluss gesichert werden. Die Aufnahme muss auch den unteren Zylinder bei einem Versagen der Rastverbindung sicher halten; dies ist noch zu prüfen.
+- Der Klickverschluss soll im spannungsfreien Zustand das volle Eigengewicht der Verkleidung, Fassung und eines größeren Design-Leuchtmittels tragen können, ohne Lastaufnahme durch elektrische Leiter. Ein kurzfristiger Versuch ersetzt keine Dauerbelastungsprüfung.
+- Geplant sind größere Globe- oder Edison-Filamentleuchtmittel mit vergleichbar geringer Leistung.
+- Materialeigenschaften, Zugentlastung, Befestigung, elektrische Sicherheit und thermische Eignung sind noch nachzuweisen. Siehe [Prüfprotokoll](testing.md).
+
+Alle Fotos in dieser Dokumentation stammen vom Projektinitiator. Die Reihenfolge wurde aus dem vorliegenden Fotomaterial und den beschriebenen Arbeitsschritten rekonstruiert.
