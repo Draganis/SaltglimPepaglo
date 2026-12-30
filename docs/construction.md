@@ -55,16 +55,16 @@ Schnittkanten sollen frei von Graten und Rissen sein. Bearbeitete Rastnasen oder
 
 Auf der geschlossenen Stirnseite des kurzen Zylinders sind zwei Öffnungen zu sehen:
 
-| Bohrung | Funktion |
-| --- | --- |
-| Kleinere, mittige Öffnung | Aufnahme der mechanischen Befestigungsschraube zur Decke |
-| Größere, seitlich versetzte Öffnung | Durchlass für die Anschlussleitung; keine Zugentlastung allein durch die Bohrung |
+| Bohrung | Verwendeter Metallbohrer (Prototyp) | Funktion |
+| --- | ---: | --- |
+| Kleinere, mittige Öffnung | Ø 4,5 mm | Aufnahme der mechanischen Befestigungsschraube zur Decke |
+| Größere, seitlich versetzte Öffnung | Ø 10 mm | Durchlass für die Anschlussleitung; keine Zugentlastung allein durch die Bohrung |
 
 <img src="../images/baldachin-bohrungen.webp" width="340" alt="Baldachinteil von außen mit mittiger kleiner und versetzter großer Bohrung">
 
 Die Schraubbefestigung wurde gewählt, damit der Baldachin möglichst bündig abschließt. Eine geklebte Magnetbefestigung war eine alternative Idee, wurde jedoch nicht validiert.
 
-Bohrungsdurchmesser, Wandstärke und notwendige Befestigungsmittel wurden bisher nicht vermessen bzw. dokumentiert. Deshalb werden hier keine erfundenen Maßangaben gemacht. Die mechanische Eignung von Kunststoff, Schraube, Untergrund und Leitungsdurchführung muss für die tatsächliche Installation geprüft werden.
+Die genannten Bohrergrößen sind die tatsächlich beim Prototyp verwendeten Nennmaße, keine verbindlichen Vorgaben für andere Nachbauten. Die kleinere Bohrung richtet sich nach der verwendeten Befestigungsschraube, die größere nach dem Außendurchmesser der durchzuführenden Leitung und der geeigneten Leitungsdurchführung. Wandstärke und Befestigungsmittel sind noch nicht näher dokumentiert. Die mechanische Eignung von Kunststoff, Schraube, Untergrund und Leitungsdurchführung muss für die tatsächliche Installation geprüft werden.
 
 ## 6. Fassungsverkleidung und Leuchtmittel – mechanisches Konzept
 
