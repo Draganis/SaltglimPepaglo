@@ -74,7 +74,7 @@ Der lange Zylinder umschließt die Baufassung. Der Erfinder nutzt den verbleiben
 | :---: | :---: | :---: |
 | <img src="../images/fassung-eingesetzt.webp" width="230" alt="Fassung innerhalb des schwarzen Gehäuses"> | <img src="../images/leuchtmittel-eingesetzt.webp" width="230" alt="Filament-LED ragt aus dem Zylinder"> | <img src="../images/pepaglo.webp" width="230" alt="Schwarzer mechanisch zusammengesetzter Prototyp"> |
 
-Beim dokumentierten Prototyp kommt eine warmweiße 2-W-Filament-LED zum Einsatz. Typ und Sockelgröße der verwendeten Fassung sowie die genauen Maße sind noch zu ergänzen. Die axiale Aufnahme ist keine nachgewiesene Leitungszugentlastung. Offene elektrische Anschlüsse in den Fotos sind ausschließlich Entwicklungszustände, keine Vorlage zum Verdrahten.
+Beim dokumentierten Prototyp kommt eine warmweiße OSRAM-Filament-LED mit E27-Sockel, 1,8 W Nennleistung und 250 lm zum Einsatz (ursprünglich als 2-W-LED beschrieben). Der genaue Fassungstyp und die Gehäusemaße sind noch zu ergänzen. Siehe [Leuchtmittelvergleich](lighting.md). Die axiale Aufnahme ist keine nachgewiesene Leitungszugentlastung. Offene elektrische Anschlüsse in den Fotos sind ausschließlich Entwicklungszustände, keine Vorlage zum Verdrahten.
 
 ## 7. Zusammenführung der Zylinder
 
@@ -100,7 +100,7 @@ Dieser einzelne praktische Versuch ist noch kein vollständiger Nachweis der Eig
 
 ### Weitere Entwicklung
 - Der Klickverschluss soll im spannungsfreien Zustand das volle Eigengewicht der Verkleidung, Fassung und eines größeren Design-Leuchtmittels tragen können, ohne Lastaufnahme durch elektrische Leiter. Ein kurzfristiger Versuch ersetzt keine Dauerbelastungsprüfung.
-- Geplant sind größere Globe- oder Edison-Filamentleuchtmittel mit vergleichbar geringer Leistung.
+- Als größere Globe-Variante wurde EGLO connect.2 (4,9 W, 360 lm) ausgewählt. Die neue Leistung liegt über der des bisherigen Prototyps und erfordert eine getrennte Bewertung.
 - Materialeigenschaften, Zugentlastung, Befestigung, elektrische Sicherheit und thermische Eignung sind noch nachzuweisen. Siehe [Prüfprotokoll](testing.md).
 
 Alle Fotos in dieser Dokumentation stammen vom Projektinitiator. Die Reihenfolge wurde aus dem vorliegenden Fotomaterial und den beschriebenen Arbeitsschritten rekonstruiert.

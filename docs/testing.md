@@ -9,7 +9,7 @@ Stand: 30.12.2026. Die Angaben sind die eigenen Beobachtungen des Projektinitiat
 | Parameter | Saltglim (Beige) | Pepaglo (Schwarz) |
 | --- | --- | --- |
 | Position | Deckenmontierter Prototyp | Separater bodennaher Versuchsaufbau |
-| Leuchtmittel | Warmweiße 2-W-LED | Warmweiße 2-W-LED |
+| Leuchtmittel | OSRAM E27, 1,8 W, 250 lm, warmweiß | OSRAM E27, 1,8 W, 250 lm, warmweiß |
 | Dauer | 4 Stunden | 4 Stunden, zeitgleich |
 | Gehäuse | Keine wahrnehmbare Erwärmung | Keine wahrnehmbare Erwärmung |
 | Fassung und Leuchtmittel | Als kühl beschrieben | Als kühl beschrieben |
@@ -17,7 +17,7 @@ Stand: 30.12.2026. Die Angaben sind die eigenen Beobachtungen des Projektinitiat
 
 ![Saltglim während der dokumentierten Beobachtung](../images/saltglim-lit.webp)
 
-Es wurden keine konkreten Messwerte oder Sensorpositionen angegeben. Die Beobachtung „nicht wärmer als Zimmertemperatur“ ist eine subjektive Einschätzung und keine Messung. Sie gilt ausschließlich für die getestete Konfiguration. Sie ist kein Nachweis dauerhaft zulässiger Betriebsbedingungen.
+Die Leistungsangabe wurde am 31.12.2026 anhand des Verpackungsfotos von ursprünglich rund 2 W auf 1,8 W präzisiert. Es wurden keine konkreten Messwerte oder Sensorpositionen angegeben. Die Beobachtung „nicht wärmer als Zimmertemperatur“ ist eine subjektive Einschätzung und keine Messung. Sie gilt ausschließlich für die getestete Konfiguration. Sie ist kein Nachweis dauerhaft zulässiger Betriebsbedingungen.
 
 ## Praktischer Fangversuch
 
@@ -33,8 +33,10 @@ Die Angaben stammen vom Projektinitiator. Fallhöhe, Gewicht, Wiederholungsanzah
 ## Nächste Schritte
 
 - [ ] Material beider Varianten eindeutig bestimmen.
-- [ ] Lichtstrom, Sockeltyp, Gewicht und Typ der verwendeten Leuchtmittel ergänzen.
-- [ ] Design-Filamentleuchtmittel mit vergleichbarer geringer Leistungsaufnahme auswählen.
+- [x] Nennleistung, Lichtstrom und E27-Sockel des bisherigen Leuchtmittels anhand der Verpackung dokumentiert.
+- [ ] Gewicht und genaue Fassungstypen ergänzen.
+- [x] Größeres Design-Leuchtmittel ausgewählt: EGLO connect.2, 4,9 W, 360 lm.
+- [ ] Mechanische und thermische Eignung der neuen 4,9-W-Variante gesondert bewerten; die Beobachtung mit 1,8 W ist darauf nicht übertragbar.
 - [ ] Spannungsfreie Prüfung der Rastverbindung mit dem tatsächlichen Gewicht, ohne Abstützung durch Anschlussleiter; Dauerlast, Alterung und Drehkräfte berücksichtigen.
 - [x] Prototypische Fangverbindung über Befestigungsschraube, Unterlegscheibe, Büroklammer und lockeren Faden/Draht zur Fassungsöse umgesetzt (Angabe des Erfinders).
 - [x] Ersten praktischen Fangversuch durch Lösen des Klickverschlusses durchgeführt; der Faden fing die Konstruktion auf (Eigenbeobachtung).

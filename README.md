@@ -28,6 +28,7 @@ Das originale Produkt wird hier nur als Bezugsquelle für den Umbau genannt. Das
 
 - [Bebilderte Umbau-Dokumentation – 8 Schritte, 17 Originalfotos](docs/construction.md)
 - [Materialuntersuchung](docs/materials.md)
+- [Leuchtmittelvergleich und Produktdaten](docs/lighting.md)
 - [Versuche und offene Prüfungen](docs/testing.md)
 - [Sicherheitshinweise](SAFETY.md)
 - [Disclaimer](DISCLAIMER.md)
@@ -37,10 +38,10 @@ Das originale Produkt wird hier nur als Bezugsquelle für den Umbau genannt. Das
 | Thema | Stand |
 | --- | --- |
 | Zwei physische Prototypen | Realisiert |
-| 2-W-LED, warmweiß, 4 h paralleler Betrieb | Vom Erfinder berichtet; keine fühlbare Erwärmung |
+| OSRAM 1,8-W-LED (250 lm), warmweiß, 4 h paralleler Betrieb | Vom Erfinder berichtet; keine fühlbare Erwärmung |
 | Quantitative Temperaturmessung | Ausstehend |
 | Kunststoffidentifikation | Dichtevergleich durchgeführt; genaue Zusammensetzung unbekannt |
-| Größere Design-Filamentlampen | Geplant |
+| Größere Design-Filamentlampen | EGLO connect.2 (4,9 W, 360 lm) ausgewählt; mechanische/thermische Prüfung ausstehend |
 | Rastverbindung und zusätzlicher Fallschutz | Praktischer Fangversuch erfolgreich (Eigenbeobachtung); dauerhafter Belastungs- und Eignungsnachweis ausstehend |
 | Elektrische Sicherheitsprüfung | Ausstehend |
 
