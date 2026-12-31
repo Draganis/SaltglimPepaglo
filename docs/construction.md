@@ -84,7 +84,7 @@ Stand: 31.12.2026. Beim Wechsel zum größeren EGLO connect.2 Globe (Ø 125 × 1
 | :---: | :---: |
 | <img src="../images/globe-ring-comparison.jpeg" width="430" alt="Zwei beigefarbene lange Zylinder mit unterschiedlich bearbeiteter Innenringaufnahme"> | <img src="../images/saltglim-connect-globe.jpeg" width="290" alt="Saltglim mit leuchtender großer Spiralfilament-Kugel"> |
 
-Die Fotos belegen die optische Passform und den leuchtenden Prototyp. Die Seite mit dem sichtbar nachbearbeiteten Ring wurde anhand der Aufnahme als links zugeordnet. Werkzeug, exakter Durchmesser, Bearbeitungstiefe und veränderte Wandstärke sind nicht angegeben; es werden daher keine Maße oder Bearbeitungsverfahren abgeleitet. Die geänderte Aufnahme erfordert erneut eine Prüfung der mechanischen Festigkeit und des thermischen Verhaltens, insbesondere auch bei Versagen des Klickverschlusses.
+Die Fotos belegen die optische Passform und den leuchtenden Prototyp. Die Seite mit dem sichtbar nachbearbeiteten Ring wurde anhand der Aufnahme als links zugeordnet. Die Nachbearbeitung des demontierten Innenrings erfolgt laut Erfinder mit einem Cutter (Teppichmesser) oder alternativ mit einem Dremel, falls vorhanden. Exakter Durchmesser, Bearbeitungstiefe und verbleibende Wandstärke richten sich nach der verwendeten Fassung und sind bisher nicht vermessen; es werden daher keine verbindlichen Maße angegeben. Bei der Bearbeitung das Werkstück sichern, geeigneten Augen- und Handschutz verwenden und die verbleibende Ringaufnahme auf Beschädigungen prüfen. Die geänderte Aufnahme erfordert erneut eine Prüfung der mechanischen Festigkeit und des thermischen Verhaltens, insbesondere auch bei Versagen des Klickverschlusses.
 
 ## 7. Zusammenführung der Zylinder
 
