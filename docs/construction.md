@@ -76,6 +76,16 @@ Der lange Zylinder umschließt die Baufassung. Der Erfinder nutzt den verbleiben
 
 Beim dokumentierten Prototyp kommt eine warmweiße OSRAM-Filament-LED mit E27-Sockel, 1,8 W Nennleistung und 250 lm zum Einsatz (ursprünglich als 2-W-LED beschrieben). Der genaue Fassungstyp und die Gehäusemaße sind noch zu ergänzen. Siehe [Leuchtmittelvergleich](lighting.md). Die axiale Aufnahme ist keine nachgewiesene Leitungszugentlastung. Offene elektrische Anschlüsse in den Fotos sind ausschließlich Entwicklungszustände, keine Vorlage zum Verdrahten.
 
+### 6.1 Anpassung für Globe-Leuchtmittel
+
+Stand: 31.12.2026. Beim Wechsel zum größeren EGLO connect.2 Globe (Ø 125 × 170 mm, 4,9 W) passte das Leuchtmittel mit der bisherigen Position der Baufassung nicht ausreichend in die Verkleidung. Der Erfinder hat die Innenringaufnahme des langen Zylinders entsprechend angepasst. Die Baufassung sitzt nach seinen Angaben fest im Ring, ragt aber etwas weiter nach unten aus dem Gehäuse heraus. Dadurch erhält der größere Glaskolben den benötigten Platz.
+
+| Innenring: bearbeitete Aufnahme links, Vergleich rechts | Saltglim mit großer Globe-LED |
+| :---: | :---: |
+| <img src="../images/globe-ring-comparison.jpeg" width="430" alt="Zwei beigefarbene lange Zylinder mit unterschiedlich bearbeiteter Innenringaufnahme"> | <img src="../images/saltglim-connect-globe.jpeg" width="290" alt="Saltglim mit leuchtender großer Spiralfilament-Kugel"> |
+
+Die Fotos belegen die optische Passform und den leuchtenden Prototyp. Die Seite mit dem sichtbar nachbearbeiteten Ring wurde anhand der Aufnahme als links zugeordnet. Werkzeug, exakter Durchmesser, Bearbeitungstiefe und veränderte Wandstärke sind nicht angegeben; es werden daher keine Maße oder Bearbeitungsverfahren abgeleitet. Die geänderte Aufnahme erfordert erneut eine Prüfung der mechanischen Festigkeit und des thermischen Verhaltens, insbesondere auch bei Versagen des Klickverschlusses.
+
 ## 7. Zusammenführung der Zylinder
 
 Der ursprüngliche Klickverschluss verbindet den kurzen Baldachin und den langen Fassungszylinder. Dadurch bleibt die ursprüngliche durchgängige Riffelung erhalten und die Verkleidung ist demontierbar. Der Baldachin soll später den Anschlussbereich abdecken.
@@ -100,7 +110,7 @@ Dieser einzelne praktische Versuch ist noch kein vollständiger Nachweis der Eig
 
 ### Weitere Entwicklung
 - Der Klickverschluss soll im spannungsfreien Zustand das volle Eigengewicht der Verkleidung, Fassung und eines größeren Design-Leuchtmittels tragen können, ohne Lastaufnahme durch elektrische Leiter. Ein kurzfristiger Versuch ersetzt keine Dauerbelastungsprüfung.
-- Als größere Globe-Variante wurde EGLO connect.2 (4,9 W, 360 lm) ausgewählt. Die neue Leistung liegt über der des bisherigen Prototyps und erfordert eine getrennte Bewertung.
+- Saltglim wurde mit dem größeren EGLO connect.2 Globe (4,9 W, 360 lm) nach Anpassung der Innenringaufnahme montiert und leuchtend fotografiert. Die neue Leistung liegt über der des bisherigen Prototyps und erfordert eine getrennte Bewertung.
 - Materialeigenschaften, Zugentlastung, Befestigung, elektrische Sicherheit und thermische Eignung sind noch nachzuweisen. Siehe [Prüfprotokoll](testing.md).
 
 Alle Fotos in dieser Dokumentation stammen vom Projektinitiator. Die Reihenfolge wurde aus dem vorliegenden Fotomaterial und den beschriebenen Arbeitsschritten rekonstruiert.

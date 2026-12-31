@@ -30,12 +30,17 @@ Die Leistungsangabe wurde am 31.12.2026 anhand des Verpackungsfotos von ursprün
 
 Die Angaben stammen vom Projektinitiator. Fallhöhe, Gewicht, Wiederholungsanzahl, Fadentyp, elektrische Betriebsbedingungen und weitere Prüfparameter wurden nicht angegeben. Die Sicherheit einer dauerhaften Installation, Alterungsbeständigkeit und Eignung bei schwereren Leuchtmitteln bleiben offen. Weitere Fall- bzw. mechanische Belastungsprüfungen nur in geeigneter, spannungsfreier Prüfumgebung durchführen lassen; der Versuch ist keine Aufforderung, eine Leuchte an der Decke fallen zu lassen.
 
+## Globe-Variante – erste Beobachtung (31.12.2026)
+
+Saltglim ist nach Anpassung der Fassungsaufnahme mit der größeren Kugel fotografiert worden. Die Baufassung sitzt nach Angaben des Erfinders fest im Ring und steht weiter nach unten heraus. Das Leuchtmittel passt nun und leuchtet. Dauer, Helligkeitseinstellung und Temperaturen sind für diese neue Konfiguration noch nicht dokumentiert. Dies ist ein Passform- und Funktionsnachweis, kein Belastungs- oder Dauertest. Siehe [Konstruktion](construction.md#61-anpassung-für-globe-leuchtmittel).
+
 ## Nächste Schritte
 
 - [ ] Material beider Varianten eindeutig bestimmen.
 - [x] Nennleistung, Lichtstrom und E27-Sockel des bisherigen Leuchtmittels anhand der Verpackung dokumentiert.
 - [ ] Gewicht und genaue Fassungstypen ergänzen.
 - [x] Größeres Design-Leuchtmittel ausgewählt: EGLO connect.2, 4,9 W, 360 lm.
+- [x] Fassungsaufnahme von Saltglim für die größere Globe angepasst und Passform am leuchtenden Prototyp dokumentiert (31.12.2026).
 - [ ] Mechanische und thermische Eignung der neuen 4,9-W-Variante gesondert bewerten; die Beobachtung mit 1,8 W ist darauf nicht übertragbar.
 - [ ] Spannungsfreie Prüfung der Rastverbindung mit dem tatsächlichen Gewicht, ohne Abstützung durch Anschlussleiter; Dauerlast, Alterung und Drehkräfte berücksichtigen.
 - [x] Prototypische Fangverbindung über Befestigungsschraube, Unterlegscheibe, Büroklammer und lockeren Faden/Draht zur Fassungsöse umgesetzt (Angabe des Erfinders).

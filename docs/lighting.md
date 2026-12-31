@@ -2,7 +2,7 @@
 
 [← Projektübersicht](../README.md) · [Prüfprotokoll](testing.md)
 
-Stand: 31.12.2026. Die Angaben stammen aus den Verpackungsfotos des Projektinitiators. Die dritte Variante wurde ausgewählt, aber noch nicht als eingebaut oder getestet bestätigt.
+Stand: 31.12.2026. Die Angaben stammen aus den Verpackungsfotos des Projektinitiators. Die dritte Variante wurde ausgewählt und ist nach Anpassung der Innenringaufnahme in Saltglim montiert und leuchtend fotografiert. Ein Dauer- oder Temperaturtest ist für diese Konfiguration noch nicht dokumentiert.
 
 | Merkmal | Bisher: OSRAM | Erwogen: OSRAM Globe | Ausgewählt: EGLO connect.2 |
 | --- | --- | --- | --- |
@@ -25,6 +25,12 @@ Stand: 31.12.2026. Die Angaben stammen aus den Verpackungsfotos des Projektiniti
 | OSRAM aktuell | OSRAM Globe | EGLO connect.2 |
 | :---: | :---: | :---: |
 | <img src="../images/osram-1-8w.jpeg" width="230" alt="OSRAM 1,8 W 250 lm E27"> | <img src="../images/osram-globe-5-9w.jpeg" width="230" alt="OSRAM Globe 5,9 W 806 lm"> | <img src="../images/eglo-connect-4-9w.jpeg" width="230" alt="EGLO connect.2 Verpackungsdaten"> |
+
+## Einbau in Saltglim
+
+<img src="../images/saltglim-connect-globe.jpeg" width="370" alt="Saltglim mit der EGLO Globe-Spiralfilament-LED">
+
+Die Baufassung wurde durch Anpassung der Innenringaufnahme tiefer positioniert, damit die größere Kugel passt. Siehe [Globe-Anpassung](construction.md#61-anpassung-für-globe-leuchtmittel).
 
 ## Auswertung
 
